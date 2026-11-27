@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'fullworks/stop-wp-emails-going-to-spam',
-        'pretty_version' => 'v2.2.2',
-        'version' => '2.2.2.0',
-        'reference' => '4d030998384cdf3c9fa95e898db295f40de4a4c5',
+        'pretty_version' => 'v2.2.3',
+        'version' => '2.2.3.0',
+        'reference' => '5773de1f61e5480c9e5dab5815dc1fe06dca2980',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'alanef/free_plugin_lib' => array(
-            'pretty_version' => '1.2.4',
-            'version' => '1.2.4.0',
-            'reference' => '13c1802b6abe03800dfc93400c92aaf0e74c4a6d',
+            'pretty_version' => '1.3.3',
+            'version' => '1.3.3.0',
+            'reference' => '4f3405264e05d8788037be2ffbd5791ea12d7f7e',
             'type' => 'library',
             'install_path' => __DIR__ . '/../alanef/free_plugin_lib',
             'aliases' => array(),
@@ -40,9 +40,9 @@
             'dev_requirement' => false,
         ),
         'fullworks/stop-wp-emails-going-to-spam' => array(
-            'pretty_version' => 'v2.2.2',
-            'version' => '2.2.2.0',
-            'reference' => '4d030998384cdf3c9fa95e898db295f40de4a4c5',
+            'pretty_version' => 'v2.2.3',
+            'version' => '2.2.3.0',
+            'reference' => '5773de1f61e5480c9e5dab5815dc1fe06dca2980',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../../',
             'aliases' => array(),
